@@ -1,8 +1,13 @@
 {
-  "videoId": "tVCXVjWOE8g",
-  "title": "Is the Shenzhen Summit a Warning? The Truth About China's Strategy",
-  "publishedAt": "2026-11-21T18:38:50+00:00",
+  "videoId": "0m__wRQISF4",
+  "title": "Why The US Keeps Using Tariffs To Control The World",
+  "publishedAt": "2026-11-28T13:32:08+00:00",
   "videos": [
+    {
+      "id": "0m__wRQISF4",
+      "title": "Why The US Keeps Using Tariffs To Control The World",
+      "publishedAt": "2026-11-28T13:32:08+00:00"
+    },
     {
       "id": "tVCXVjWOE8g",
       "title": "Is the Shenzhen Summit a Warning? The Truth About China's Strategy",
@@ -32,11 +37,6 @@
       "id": "4Q2-2vzvOaY",
       "title": "Which AI Is Actually Worth Paying For? (AI Series Ep-03)",
       "publishedAt": "2026-10-31T13:32:14+00:00"
-    },
-    {
-      "id": "6FZByVM64Nw",
-      "title": "How to Build a Team of AI and be a Special Person !! (AI Series Ep-02)",
-      "publishedAt": "2026-10-24T13:32:07+00:00"
     }
   ]
 }
