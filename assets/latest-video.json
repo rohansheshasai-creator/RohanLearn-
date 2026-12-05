@@ -1,11 +1,16 @@
 {
-  "videoId": "0m__wRQISF4",
-  "title": "Why The US Keeps Using Tariffs To Control The World",
-  "publishedAt": "2026-11-28T13:32:08+00:00",
+  "videoId": "0YQY52Wq5Zc",
+  "title": "The War That Killed Gold — And Nobody Is Telling You Why",
+  "publishedAt": "2026-12-05T13:32:23+00:00",
   "videos": [
     {
+      "id": "0YQY52Wq5Zc",
+      "title": "The War That Killed Gold — And Nobody Is Telling You Why",
+      "publishedAt": "2026-12-05T13:32:23+00:00"
+    },
+    {
       "id": "0m__wRQISF4",
-      "title": "Why The US Keeps Using Tariffs To Control The World",
+      "title": "Trump’s New Tariff Strategy: Is It Control Or Chaos?",
       "publishedAt": "2026-11-28T13:32:08+00:00"
     },
     {
@@ -27,11 +32,6 @@
       "id": "BefMI5WwfuE",
       "title": "The Truth About India's Growth: It's Not What You Think",
       "publishedAt": "2026-11-07T13:32:28+00:00"
-    },
-    {
-      "id": "0z0BJb-kZgs",
-      "title": "Why the US Midterms Matter More Than You Think",
-      "publishedAt": "2026-11-04T17:30:24+00:00"
     }
   ]
 }
